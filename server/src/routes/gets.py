@@ -2,14 +2,14 @@ from fastapi import APIRouter
 
 
 router = APIRouter(
-    prefix="/getmarket",
-    tags = ['getmarket']
+    prefix="/get-market",
+    tags = ['get-market']
 
 
 )
 
-@router.get("/users/", tags=["users"])
-async def read_users():
-    return [{"username": "Rick"}, {"username": "Morty"}]
+@router.get("/scraped/market/items")
+async def fetch_wanted_items():
+   pass
 
 
